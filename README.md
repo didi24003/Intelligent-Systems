@@ -1,14 +1,14 @@
 # Intelligent-Systems- (SIN)
 
-Práctica de Sistemas Inteligentes con experimentos de **Regresión Logística** aplicados a OpenML usando `scikit-learn`.
+Intelligent Systems lab assignment featuring **Logistic Regression** experiments applied to OpenML using `scikit-learn`.
 
-## Contenido
+## Contents
 
-* **`openml_RL_hepático.ipynb`** — Clasificación binaria de pacientes hepáticos (OpenML `data_id=1480`, suite `99`, 583 muestras) y búsqueda de hiperparámetros (`solver`, `max_iter`, `C`, `tol`).
-  * **Modelo base:** 29.9% error de test (26.6% train).
-  * **Mejor resultado:** ~26.5% error de test con `max_iter=20`, `solver='lbfgs'`, `C=0.1` y `tol=0.001`.
+- **`openml_RL_hepático.ipynb`** — Binary classification of liver patients (OpenML `data_id=1480`, suite `99`, 583 samples) and hyperparameter tuning (`solver`, `max_iter`, `C`, `tol`).
+  - **Baseline model:** 29.9% test error (26.6% train).
+  - **Best result:** ~26.5% test error with `max_iter=20`, `solver='lbfgs'`, `C=0.1`, and `tol=0.001`.
 
-## Requisitos
+## Requirements
 
 ```bash
 pip install openml scikit-learn numpy
